@@ -1,4 +1,8 @@
 .env
+venv/
+__pycache__/
 /-niedokonczone.py
 /cheatsheet-python-1.pdf
-/venv
+/cheatsheet-python-2.pdf
+/wiki.py
+/wikipedia.py
